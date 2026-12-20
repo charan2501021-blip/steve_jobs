@@ -23,7 +23,7 @@ body::before {
         linear-gradient(to right,
             rgba(0, 0, 0, 0.90),
             rgba(0, 0, 0, 0.25)),
-        url("steve jobs.jpeg")
+        url("steve jobs.jpeg");    
 
     background-repeat: no-repeat;
     background-position: 75% center;
